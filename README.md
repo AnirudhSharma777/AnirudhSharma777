@@ -21,20 +21,6 @@ A Passionate Full Stack Developer & Backend Engineer
 #### 🛢️ Databases
 [![My Skills](https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=light)](https://skillicons.dev)
 
-#### 🧪 Testing
-- JUnit
-- Mockit
-
-#### 🏗️ Concepts
-- OOPS (Object-Oriented Programming)
-- RDBMS (Relational Database Management Systems)
-- REST APIs
-- Git & GitHub
-- HTTPS
-- CI/CD Pipelines
-- Kafka & Zookeeper
-
----
 
 ### 🤝 I'm looking to collaborate on
 - Spring Boot projects
