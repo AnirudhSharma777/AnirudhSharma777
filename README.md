@@ -7,11 +7,11 @@ A Passionate Full Stack Developer & Backend Engineer
 ### 🧑‍💻 Tech Stack
 
 #### 🌐 Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=cpp,java,c,html,css,javascript,typescript,sql&perline=9&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,java,python,c,html,css,javascript,typescript,sql&perline=9&theme=light)](https://skillicons.dev)
 
 
 #### 📚 Frameworks & Libraries
-[![My Skills](https://skillicons.dev/icons?i=react,nodejs,express,spring,hibernate,bootstrap,tailwind,angular&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nodejs,express,springboot,fastapi,hibernate,bootstrap,tailwind&theme=light)](https://skillicons.dev)
 
 
 #### 🔧 Developer Tools
@@ -19,7 +19,7 @@ A Passionate Full Stack Developer & Backend Engineer
 
 
 #### 🛢️ Databases
-[![My Skills](https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=mysql,mongodb,elasticsearch,postgresql,redis&theme=light)](https://skillicons.dev)
 
 
 ### 🤝 I'm looking to collaborate on
