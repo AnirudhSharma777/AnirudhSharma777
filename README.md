@@ -1,9 +1,6 @@
 ## Hi 👋, I'm Anirudh
 
-### Software Engineer focused on backend and full-stack development, with hands-on experience building and supporting
-    production applications using Java, Spring Boot, REST APIs, microservices, and PostgreSQL. Experienced in client
-    requirement analysis, frontend–backend implementation, production troubleshooting, and delivering features end to end.
-    Currently building AI-powered applications using Python, FastAPI, LLMs, and RAG
+### Software Engineer focused on backend and full-stack development, with hands-on experience building and supporting production applications using Java, Spring Boot, REST APIs, microservices, and PostgreSQL. Experienced in client requirement analysis, frontend–backend implementation, production troubleshooting, and delivering features end to end. Currently building AI-powered applications using Python, FastAPI, LLMs, and RAG
 
 ---
 
