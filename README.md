@@ -7,7 +7,7 @@ A Passionate Full Stack Developer & Backend Engineer
 ### 🧑‍💻 Tech Stack
 
 #### 🌐 Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=java,python,c,cpp,html,css,javascript,typescript,sql&perline=9&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,python,c,cpp,javascript,typescript,sql&perline=9&theme=light)](https://skillicons.dev)
 
 
 #### 📚 Frameworks & Libraries
