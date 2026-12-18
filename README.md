@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Anirudh
 
-# Software Engineer focused on backend and full-stack development, with hands-on experience building and supporting
+### Software Engineer focused on backend and full-stack development, with hands-on experience building and supporting
 production applications using Java, Spring Boot, REST APIs, microservices, and PostgreSQL. Experienced in client
 requirement analysis, frontend–backend implementation, production troubleshooting, and delivering features end to end.
 Currently building AI-powered applications using Python, FastAPI, LLMs, and RAG
@@ -14,7 +14,7 @@ Currently building AI-powered applications using Python, FastAPI, LLMs, and RAG
 
 
 #### 📚 Frameworks & Libraries
-[![My Skills](https://skillicons.dev/icons?i=react,nodejs,express,spring,fastapi,langchain,langgraph,llm,rag,hibernate,bootstrap,tailwind&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nodejs,express,spring,fastapi,hibernate,bootstrap,tailwind&theme=light)](https://skillicons.dev)
 
 
 #### 🔧 Developer Tools
